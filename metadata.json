@@ -1,0 +1,6 @@
+{
+  "name": "TrustMatrix",
+  "description": "AI-powered financial transaction fraud detection platform for ZERO DAY — QUANTUM HACK 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

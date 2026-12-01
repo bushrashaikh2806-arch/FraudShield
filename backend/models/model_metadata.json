@@ -1,0 +1,268 @@
+{
+  "model_name": "LightGBM",
+  "model_version": "LightGBM-v1.0",
+  "trained_at": "2026-12-01T04:53:29.407072+00:00",
+  "scikit_learn_version": "1.9.1",
+  "python_version": "3.11.2",
+  "random_state": 42,
+  "dataset_rows": 8000,
+  "train_split_rows": 6400,
+  "val_split_rows": 1600,
+  "features": [
+    "amount",
+    "transaction_hour",
+    "transaction_type",
+    "device_type",
+    "new_device",
+    "failed_attempts",
+    "location_risk",
+    "merchant_risk",
+    "account_age_days",
+    "previous_transactions",
+    "average_transaction_amount",
+    "transactions_last_1h",
+    "international_transaction"
+  ],
+  "numeric_features": [
+    "amount",
+    "transaction_hour",
+    "new_device",
+    "failed_attempts",
+    "location_risk",
+    "merchant_risk",
+    "account_age_days",
+    "previous_transactions",
+    "average_transaction_amount",
+    "transactions_last_1h",
+    "international_transaction"
+  ],
+  "categorical_features": [
+    "transaction_type",
+    "device_type"
+  ],
+  "excluded_columns": [
+    "transaction_id",
+    "fraud"
+  ],
+  "selected_threshold": 0.625,
+  "risk_thresholds": {
+    "low_max": 0.25,
+    "medium_max": 0.5,
+    "high_max": 0.8
+  },
+  "validation_metrics": {
+    "f1": 0.3708,
+    "precision": 0.3128,
+    "recall": 0.4551,
+    "roc_auc": 0.7731,
+    "pr_auc": 0.3332,
+    "confusion_matrix": [
+      [
+        1288,
+        156
+      ],
+      [
+        85,
+        71
+      ]
+    ],
+    "f1_at_default_0_5": 0.3119,
+    "cv_oof_f1": 0.3235,
+    "cv_roc_auc": 0.7438,
+    "cv_pr_auc": 0.2908
+  },
+  "model_comparison": [
+    {
+      "model_name": "LightGBM",
+      "cv_roc_auc": 0.7438,
+      "cv_pr_auc": 0.2908,
+      "cv_tuned_threshold": 0.625,
+      "cv_oof_f1": 0.3235,
+      "val_roc_auc": 0.7731,
+      "val_pr_auc": 0.3332,
+      "val_f1_at_0_5": 0.3119,
+      "val_precision_at_0_5": 0.2048,
+      "val_recall_at_0_5": 0.6538,
+      "selected_threshold": 0.625,
+      "val_f1": 0.3708,
+      "val_precision": 0.3128,
+      "val_recall": 0.4551,
+      "val_confusion_matrix": [
+        [
+          1288,
+          156
+        ],
+        [
+          85,
+          71
+        ]
+      ],
+      "val_tn": 1288,
+      "val_fp": 156,
+      "val_fn": 85,
+      "val_tp": 71,
+      "val_oracle_threshold": 0.615,
+      "val_oracle_f1": 0.3722
+    },
+    {
+      "model_name": "LogisticRegression",
+      "cv_roc_auc": 0.7488,
+      "cv_pr_auc": 0.2949,
+      "cv_tuned_threshold": 0.645,
+      "cv_oof_f1": 0.3372,
+      "val_roc_auc": 0.7815,
+      "val_pr_auc": 0.3174,
+      "val_f1_at_0_5": 0.3174,
+      "val_precision_at_0_5": 0.207,
+      "val_recall_at_0_5": 0.6795,
+      "selected_threshold": 0.645,
+      "val_f1": 0.3632,
+      "val_precision": 0.2967,
+      "val_recall": 0.4679,
+      "val_confusion_matrix": [
+        [
+          1271,
+          173
+        ],
+        [
+          83,
+          73
+        ]
+      ],
+      "val_tn": 1271,
+      "val_fp": 173,
+      "val_fn": 83,
+      "val_tp": 73,
+      "val_oracle_threshold": 0.625,
+      "val_oracle_f1": 0.3699
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "cv_roc_auc": 0.7452,
+      "cv_pr_auc": 0.2934,
+      "cv_tuned_threshold": 0.57,
+      "cv_oof_f1": 0.3252,
+      "val_roc_auc": 0.7717,
+      "val_pr_auc": 0.3299,
+      "val_f1_at_0_5": 0.3065,
+      "val_precision_at_0_5": 0.2008,
+      "val_recall_at_0_5": 0.6474,
+      "selected_threshold": 0.57,
+      "val_f1": 0.3482,
+      "val_precision": 0.2544,
+      "val_recall": 0.5513,
+      "val_confusion_matrix": [
+        [
+          1192,
+          252
+        ],
+        [
+          70,
+          86
+        ]
+      ],
+      "val_tn": 1192,
+      "val_fp": 252,
+      "val_fn": 70,
+      "val_tp": 86,
+      "val_oracle_threshold": 0.61,
+      "val_oracle_f1": 0.372
+    },
+    {
+      "model_name": "XGBoost",
+      "cv_roc_auc": 0.7451,
+      "cv_pr_auc": 0.2942,
+      "cv_tuned_threshold": 0.57,
+      "cv_oof_f1": 0.3262,
+      "val_roc_auc": 0.7722,
+      "val_pr_auc": 0.3337,
+      "val_f1_at_0_5": 0.3096,
+      "val_precision_at_0_5": 0.2028,
+      "val_recall_at_0_5": 0.6538,
+      "selected_threshold": 0.57,
+      "val_f1": 0.3448,
+      "val_precision": 0.2522,
+      "val_recall": 0.5449,
+      "val_confusion_matrix": [
+        [
+          1192,
+          252
+        ],
+        [
+          71,
+          85
+        ]
+      ],
+      "val_tn": 1192,
+      "val_fp": 252,
+      "val_fn": 71,
+      "val_tp": 85,
+      "val_oracle_threshold": 0.63,
+      "val_oracle_f1": 0.3708
+    },
+    {
+      "model_name": "ExtraTrees",
+      "cv_roc_auc": 0.7229,
+      "cv_pr_auc": 0.2638,
+      "cv_tuned_threshold": 0.6,
+      "cv_oof_f1": 0.307,
+      "val_roc_auc": 0.762,
+      "val_pr_auc": 0.2939,
+      "val_f1_at_0_5": 0.317,
+      "val_precision_at_0_5": 0.2105,
+      "val_recall_at_0_5": 0.641,
+      "selected_threshold": 0.6,
+      "val_f1": 0.3303,
+      "val_precision": 0.3158,
+      "val_recall": 0.3462,
+      "val_confusion_matrix": [
+        [
+          1327,
+          117
+        ],
+        [
+          102,
+          54
+        ]
+      ],
+      "val_tn": 1327,
+      "val_fp": 117,
+      "val_fn": 102,
+      "val_tp": 54,
+      "val_oracle_threshold": 0.57,
+      "val_oracle_f1": 0.3409
+    },
+    {
+      "model_name": "RandomForest",
+      "cv_roc_auc": 0.7236,
+      "cv_pr_auc": 0.2602,
+      "cv_tuned_threshold": 0.53,
+      "cv_oof_f1": 0.3072,
+      "val_roc_auc": 0.7588,
+      "val_pr_auc": 0.285,
+      "val_f1_at_0_5": 0.3133,
+      "val_precision_at_0_5": 0.2188,
+      "val_recall_at_0_5": 0.5513,
+      "selected_threshold": 0.53,
+      "val_f1": 0.3087,
+      "val_precision": 0.2336,
+      "val_recall": 0.4551,
+      "val_confusion_matrix": [
+        [
+          1211,
+          233
+        ],
+        [
+          85,
+          71
+        ]
+      ],
+      "val_tn": 1211,
+      "val_fp": 233,
+      "val_fn": 85,
+      "val_tp": 71,
+      "val_oracle_threshold": 0.505,
+      "val_oracle_f1": 0.317
+    }
+  ]
+}

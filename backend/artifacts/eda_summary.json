@@ -1,0 +1,345 @@
+{
+  "dataset_path": "/app/applet/data/train.csv",
+  "shape": {
+    "rows": 8000,
+    "columns": 15
+  },
+  "duplicate_rows": 0,
+  "unique_transaction_ids": 8000,
+  "target_distribution": {
+    "legitimate_0": 7222,
+    "fraud_1": 778,
+    "fraud_rate_pct": 9.725,
+    "imbalance_ratio_0_to_1": 9.28
+  },
+  "missing_values": {
+    "device_type": {
+      "missing_count": 139,
+      "missing_pct": 1.738
+    },
+    "location_risk": {
+      "missing_count": 131,
+      "missing_pct": 1.638
+    },
+    "merchant_risk": {
+      "missing_count": 140,
+      "missing_pct": 1.75
+    },
+    "average_transaction_amount": {
+      "missing_count": 156,
+      "missing_pct": 1.95
+    }
+  },
+  "numeric_distributions": {
+    "amount": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 775.5672,
+      "std": 1226.7972,
+      "min": 4.11,
+      "q25": 182.145,
+      "median": 410.565,
+      "q75": 889.37,
+      "max": 25954.33,
+      "skew": 6.66
+    },
+    "transaction_hour": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 11.4886,
+      "std": 6.9265,
+      "min": 0.0,
+      "q25": 6.0,
+      "median": 11.0,
+      "q75": 17.0,
+      "max": 23.0,
+      "skew": 0.0086
+    },
+    "new_device": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 0.1209,
+      "std": 0.326,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 1.0,
+      "skew": 2.3265
+    },
+    "failed_attempts": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 0.4525,
+      "std": 0.6709,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 1.0,
+      "max": 4.0,
+      "skew": 1.4769
+    },
+    "location_risk": {
+      "count": 7869,
+      "missing": 131,
+      "mean": 49.5341,
+      "std": 28.9499,
+      "min": 0.0,
+      "q25": 24.0,
+      "median": 49.0,
+      "q75": 74.0,
+      "max": 100.0,
+      "skew": 0.0133
+    },
+    "merchant_risk": {
+      "count": 7860,
+      "missing": 140,
+      "mean": 49.9159,
+      "std": 29.1841,
+      "min": 0.0,
+      "q25": 25.0,
+      "median": 50.0,
+      "q75": 75.0,
+      "max": 100.0,
+      "skew": 0.0072
+    },
+    "account_age_days": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 1837.5965,
+      "std": 1062.4801,
+      "min": 1.0,
+      "q25": 912.0,
+      "median": 1848.5,
+      "q75": 2756.25,
+      "max": 3650.0,
+      "skew": -0.0108
+    },
+    "previous_transactions": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 246.7234,
+      "std": 143.56,
+      "min": 0.0,
+      "q25": 122.0,
+      "median": 244.0,
+      "q75": 370.0,
+      "max": 500.0,
+      "skew": 0.0206
+    },
+    "average_transaction_amount": {
+      "count": 7844,
+      "missing": 156,
+      "mean": 389.663,
+      "std": 329.2658,
+      "min": 22.05,
+      "q25": 179.3875,
+      "median": 295.865,
+      "q75": 485.6325,
+      "max": 4504.59,
+      "skew": 2.9127
+    },
+    "transactions_last_1h": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 1.675,
+      "std": 1.3075,
+      "min": 0.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 9.0,
+      "skew": 0.8091
+    },
+    "international_transaction": {
+      "count": 8000,
+      "missing": 0,
+      "mean": 0.0795,
+      "std": 0.2705,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 1.0,
+      "skew": 3.1094
+    }
+  },
+  "categorical_distributions": {
+    "transaction_type": {
+      "UPI": {
+        "count": 3924,
+        "fraud_count": 376,
+        "fraud_rate_pct": 9.58
+      },
+      "Card": {
+        "count": 2269,
+        "fraud_count": 212,
+        "fraud_rate_pct": 9.34
+      },
+      "NetBanking": {
+        "count": 1222,
+        "fraud_count": 123,
+        "fraud_rate_pct": 10.07
+      },
+      "Wallet": {
+        "count": 585,
+        "fraud_count": 67,
+        "fraud_rate_pct": 11.45
+      }
+    },
+    "device_type": {
+      "Android": {
+        "count": 3768,
+        "fraud_count": 376,
+        "fraud_rate_pct": 9.98
+      },
+      "iOS": {
+        "count": 2001,
+        "fraud_count": 176,
+        "fraud_rate_pct": 8.8
+      },
+      "Windows": {
+        "count": 1290,
+        "fraud_count": 115,
+        "fraud_rate_pct": 8.91
+      },
+      "Mac": {
+        "count": 569,
+        "fraud_count": 67,
+        "fraud_rate_pct": 11.78
+      },
+      "Other": {
+        "count": 233,
+        "fraud_count": 30,
+        "fraud_rate_pct": 12.88
+      },
+      "MISSING": {
+        "count": 139,
+        "fraud_count": 14,
+        "fraud_rate_pct": 10.07
+      }
+    }
+  },
+  "correlations_with_fraud": {
+    "new_device": 0.1772,
+    "location_risk": 0.1305,
+    "merchant_risk": 0.1173,
+    "failed_attempts": 0.0824,
+    "transactions_last_1h": 0.08,
+    "amount": 0.0728,
+    "account_age_days": -0.0596,
+    "international_transaction": 0.0579,
+    "transaction_hour": -0.0506,
+    "average_transaction_amount": -0.0292,
+    "previous_transactions": 0.0017
+  },
+  "fraud_patterns": {
+    "new_device": {
+      "0": {
+        "count": 7033,
+        "fraud_count": 547,
+        "fraud_rate_pct": 7.78
+      },
+      "1": {
+        "count": 967,
+        "fraud_count": 231,
+        "fraud_rate_pct": 23.89
+      }
+    },
+    "international_transaction": {
+      "0": {
+        "count": 7364,
+        "fraud_count": 679,
+        "fraud_rate_pct": 9.22
+      },
+      "1": {
+        "count": 636,
+        "fraud_count": 99,
+        "fraud_rate_pct": 15.57
+      }
+    },
+    "failed_attempts": {
+      "0": {
+        "count": 5080,
+        "fraud_count": 418,
+        "fraud_rate_pct": 8.23
+      },
+      "1": {
+        "count": 2318,
+        "fraud_count": 252,
+        "fraud_rate_pct": 10.87
+      },
+      "2": {
+        "count": 515,
+        "fraud_count": 95,
+        "fraud_rate_pct": 18.45
+      },
+      "3": {
+        "count": 76,
+        "fraud_count": 11,
+        "fraud_rate_pct": 14.47
+      },
+      "4": {
+        "count": 11,
+        "fraud_count": 2,
+        "fraud_rate_pct": 18.18
+      }
+    }
+  },
+  "class_means": {
+    "amount": {
+      "legitimate_mean": 746.265,
+      "legitimate_median": 397.48,
+      "fraud_mean": 1047.577,
+      "fraud_median": 572.27
+    },
+    "location_risk": {
+      "legitimate_mean": 48.295,
+      "legitimate_median": 47.0,
+      "fraud_mean": 61.056,
+      "fraud_median": 66.0
+    },
+    "merchant_risk": {
+      "legitimate_mean": 48.792,
+      "legitimate_median": 48.0,
+      "fraud_mean": 60.329,
+      "fraud_median": 66.0
+    },
+    "account_age_days": {
+      "legitimate_mean": 1858.374,
+      "legitimate_median": 1876.0,
+      "fraud_mean": 1644.725,
+      "fraud_median": 1637.0
+    },
+    "previous_transactions": {
+      "legitimate_mean": 246.643,
+      "legitimate_median": 244.0,
+      "fraud_mean": 247.469,
+      "fraud_median": 242.5
+    },
+    "average_transaction_amount": {
+      "legitimate_mean": 392.804,
+      "legitimate_median": 300.52,
+      "fraud_mean": 360.297,
+      "fraud_median": 259.91
+    },
+    "transactions_last_1h": {
+      "legitimate_mean": 1.641,
+      "legitimate_median": 1.0,
+      "fraud_mean": 1.994,
+      "fraud_median": 2.0
+    },
+    "transaction_hour": {
+      "legitimate_mean": 11.604,
+      "legitimate_median": 12.0,
+      "fraud_mean": 10.42,
+      "fraud_median": 10.0
+    }
+  },
+  "plots_saved": [
+    "eda_class_distribution.png",
+    "eda_missing_values.png",
+    "eda_correlation_heatmap.png",
+    "eda_fraud_patterns.png"
+  ]
+}
