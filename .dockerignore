@@ -1,0 +1,12 @@
+
+node_modules
+backend/venv
+backend/.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+dist    
